@@ -1,0 +1,11 @@
+project: savantenvs/torrent-file-editor
+target: fuzz_to_json
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_to_json/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_to_json
+    libfuzzer: true
+    timeout: 5

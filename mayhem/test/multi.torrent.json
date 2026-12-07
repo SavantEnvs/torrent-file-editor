@@ -1,0 +1,36 @@
+{
+  "announce": "foo",
+  "announce-list": [
+    [
+      "foo"
+    ],
+    [
+      "bar"
+    ]
+  ],
+  "comment": "hello",
+  "created by": "test",
+  "creation date": 1700000000,
+  "encoding": "UTF-8",
+  "info": {
+    "files": [
+      {
+        "length": 10,
+        "path": [
+          "d",
+          "x.bin"
+        ]
+      },
+      {
+        "length": 5,
+        "path": [
+          "y%25z"
+        ]
+      }
+    ],
+    "name": "dir",
+    "piece length": 32768,
+    "pieces": "BBBBBBBBBBBBBBBBBBBB",
+    "private": 1
+  }
+}

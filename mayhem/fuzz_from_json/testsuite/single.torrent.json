@@ -1,0 +1,9 @@
+{
+  "announce": "http://tracker/a",
+  "info": {
+    "length": 1,
+    "name": "a",
+    "piece length": 16384,
+    "pieces": "AAAAAAAAAAAAAAAAAAAA"
+  }
+}
